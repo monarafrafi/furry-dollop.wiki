@@ -52,3 +52,7 @@ mprof run test_memory_profiler.py
 mprof plot
 ```
 
+# time profiler
+
+python -m cProfile -s tottime test_memory_profiler.py 
+
