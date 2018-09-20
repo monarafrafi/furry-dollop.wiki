@@ -9,3 +9,7 @@ coverage report
 coverage html
 
 firefox htmlcov/index.html
+
+# memory_profiler
+
+python -m memory_profiler test_memory_profiler.py 
