@@ -1,5 +1,11 @@
 Welcome to the furry-dollop wiki!
+# Tests
+boucle automatique
+```
+@pytest.mark.parametrize("readme_file,readme_style",[readme_file,readme_file.split('.')[-1]) for readme_file in blabla)]
+```
 
+def test_files(readme_file, readme_style):
 # Code Coverage
 
 coverage run --source=facture ./test_factures.py
