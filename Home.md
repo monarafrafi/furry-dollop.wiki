@@ -56,3 +56,7 @@ mprof plot
 
 python -m cProfile -s tottime test_memory_profiler.py 
 
+# decorateurs
+
+@functools.wraps(function) a utiliser pour avoir la doc de la raie fonction
+
