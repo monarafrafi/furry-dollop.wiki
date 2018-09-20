@@ -1,5 +1,29 @@
 Welcome to the furry-dollop wiki!
+
+# Pycharm Shortcuts
+
+CTRL Alt L : formate code
+
+Alt Enter
+
+CTRL Alt O : ordonne les imports
+
+CTRL Q
+
+
 # Tests
+
+pytest -v -s -l 
+
+
+-v : on affiche les tests passés
+
+-s : on affiche les prints
+
+-l : quand crash, on affiche l'état des locales
+
+--pdb : lance le debugger quand il y a un crash
+
 boucle automatique
 ```
 @pytest.mark.parametrize("readme_file,readme_style",[readme_file,readme_file.split('.')[-1]) for readme_file in blabla)]
